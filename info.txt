@@ -1,0 +1,31 @@
+etl approach
+extract
+tranform
+load
+
+scrapy installation in virtual environment 
+
+books/ is the root directory of your Scrapy project.
+books/spiders/ is a directory to store your spider definitions.
+books/items.py is a file to define the data structure of your scraped items.
+books/middlewares.py is a file to manage your custom middlewares.
+books/pipelines.py is a file to define item processing pipelines.
+books/settings.py is the settings file to configure your project.
+
+Responses : 
+.url contains the URL of the page.
+.status shows you the HTTP status code of the response.
+.headers displays all the HTTP headers of the response.
+.body contains the raw bytes of the response.
+.text contains the decoded text of the response as a Unicode string.
+
+h3 and a	=> Targets elements of that HTML element type
+>	=> Indicates a child element
+.price_color and article.product_pod	=>Indicates a class name and, optionally, specifies on which element the class name should be
+::text	=>Targets the text content of a HTML tag
+::attr(href)	=>Targets the value of an HTML attribute, in this case the URL in an href attribute
+
+.open_spider() gets called when the spider opens.
+.close_spider() gets called when the spider closes.
+.process_item() gets called for every item pipeline component. It must either return an item or raise a DropItem exception.
+.from_crawler() creates a pipeline from a Crawler in order to make the general project settings available to the pipeline.

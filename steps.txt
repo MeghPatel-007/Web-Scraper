@@ -1,0 +1,26 @@
+1 : create venv
+2 : cd venv/Scripts => activate
+3 : scrapy shell http://books.toscrape.com
+4 : make a data collector => items.py
+5 : cd to books
+6 : scrapy genspider book https://books.toscrape.com/
+7 : go to book.py for info
+8 : pagination
+9 : scrapy crawl book
+10 : connect mongodb
+11 : setup pipelines
+12 : test it
+13 : avoid duplications
+response.text => gives the whole website xml text
+
+method to scrape
+>>> books = response.css("article.product_pod")
+>>> for b in books:
+...     print(b.css("h3>a::attr(title)").get())
+... 
+
+to get prices
+>>> price = response.css("p.price_color")
+>>> for p in price:
+...     print(p.css("p::text").get())
+... 
